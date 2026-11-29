@@ -14,13 +14,25 @@ CA OraLn Cou ElCaj
 CA Spr Oce VisTC
 CA Coa SanFeDep Oce
 
-CA BARTBlue Emb SanLea
-CA BARTGre Col WarmSpr
-CA BARTOra WarmSpr Mac
-CA BARTYel Emb Roc
-CA MuniF MaiDru GreSt
-CA MuniM VanNess Emb
-CA MuniN Emb Fol
+CA BARTBlue CivCen DubPle
+CA BARTGre PowSt Ber
+CA BARTOra Ber Ric
+CA BARTRed CivCen Ric
+CA BARTYel CivCen PitTra
+CA eBART PitTra Ant
+CA CalTra Mil SanFraKing
+CA MuniF 17thCas Bea
+CA MuniJ BalPark Emb
+CA MuniK BalPark Emb
+CA MuniL WestPor Emb
+CA MuniM BalPark Emb
+CA MuniN LaPla 4thKing
+CA MuniT Sun ChiRosePak
+CA CalSt VanNess Dru
+CA PowHyde Mar Bea
+CA PowMas Mar Bay
+CA AirTrnBlue LongTermPar Loop
+CA AirTrnRed GarG/BART_S GarG/BART_F
 
 CA SRTBlue 13thSt Arc
 CA SRTGold SacValSta 13thSt
@@ -148,9 +160,7 @@ OR OraLn UniStaGliSt Park
 OR RedLn BeaTraCen PorIntAir
 OR YelLn PSUSou ExpoCen
 OR ALp 9thLov_N 9thLov_S
-OR BLp +DIV_Lov_S +SKIP_CenLib
-OR BLp GraHol +SKIP_11thMar
-OR BLp +DIV_Nor 11thMar_N
+OR BLp 11thMar_S 11thMar_N
 OR NSLn LowBond Joh_N
 OR WesExpSer BeaTraCen Wil
 
@@ -199,6 +209,8 @@ AB RedLn Sun VicParkSta
 
 AB CapLn CenPark Cla
 AB MetLn HeaSciJub NAITBlaMar
+AB ValLn MillWoo 102St
+AB HighLevBriLn Why Jas
 
 BC CanLn Wat YVRAir
 BC CanLnRic Wat RicBri

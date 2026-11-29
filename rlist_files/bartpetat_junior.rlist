@@ -5,7 +5,9 @@ NLD IC25 RotCen UtrCen
 NLD IC27 SHer Maa
 NLD IC28 AmsSlo Nij
 NLD IC30 +SKIP_Hoo Nij
+NLD IC35Bel Bre NLD/BEL
 NLD IC36 Bre Dev
+
 NLD S43Lie BEL/NLD Maa
 NLD S66 NijDuk ArnCen
 NLD S81 AmsSlo Hoo
@@ -46,13 +48,22 @@ DEU-HB 10Bre MoorStr Hbf
 ##  HH - Hamburg
 
 ##  HE - Hessen
+DEU-HE ICE78 RP/HE FraFurtHbf
+
+DEU-HE U1 HauWac SchPla
+DEU-HE U4 BocHeiWar DomRom
+DEU-HE U6 BocHeiWar HauWac
+
 DEU-HE 4Kas KonPalStaHal KonPla
+DEU-HE 11Fra Hbf BorPla
 
 ##  MV - Mecklenburg-Vorpommern
 
 ##  NI - Niedersachsen
 
 ##  NW - Nordrhein-Westfalen
+DEU-NW ICE78 NLD/DEU NW/RP
+
 DEU-NW RE1 KolnHbf DortMundHbf
 DEU-NW RE18 NLD/DEU AacHbf
 DEU-NW RE19 DusDorfHbf DEU/NLD
@@ -63,6 +74,7 @@ DEU-NW U49 DortMundHbf Hac
 
 
 ##  RP - Rheinland-Pfalz
+DEU-RP ICE78 NW/RP RP/HE
 
 ##  SL - Saarland
 
