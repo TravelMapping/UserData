@@ -780,7 +780,7 @@ NY US1 NJ/NY I-95(2B)
 NY NY3 MainSt NY86_E
 NY NY5 DonaSt I-190
 NY US6 NY17_W NY94
-NY NY7 I-88(1) I-88(4) #Future exit numbers?
+NY NY7 I-88(1) I-88(8)
 NY NY7 I-87(6) I-87(7) #Future exit numbers?
 NY US9 NJ/NY I-95(1) #Future exit numbers?
 NY US9 I-87(30) NY73 #Future exit numbers?
@@ -813,7 +813,7 @@ NY I-86FutMon 121 126 #Future exit numbers?
 NY I-86FutMon 131 I-87 #Future exit numbers?
 NY NY86 NY3_W NY73
 NY I-87 8(NYST) USA/Can #Future exit numbers?
-NY I-88 0 25A
+NY I-88 I-81 I-90
 NY I-90 PA/NY 36(NYST)
 #NY I-90 36(NYST) 25A(NYST)
 NY I-90 25A(NYST) 1
