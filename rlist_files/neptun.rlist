@@ -1,5 +1,5 @@
 # ──────────
-# 2026-11-18
+# 2026-11-29
 # ──────────
 
 # ─────────
@@ -278,6 +278,24 @@ AUT 50Lin Pos Hau
 AUT S1Obe LinzHau +DIV_R53
 AUT S2Obe Wels LinzHau
 AUT S3Obe LinzHau Pre
+
+#┌───────────────────────────────────────────┐
+#│                    BGR                    │
+#└───────────────────────────────────────────┘
+
+# ─────
+# Sofia
+# ─────
+
+BGR M1 KonVel BusPark
+BGR M2 KnuMarLui Vit
+BGR M3 HadDim GorBan
+BGR M4 KonVel SofAirPort
+
+BGR 10Sof VitBul MetVit
+BGR 11Sof MetKonVel NadNad
+BGR 20Sof TeaSof IskSho
+BGR 27Sof KnuMarLui SveNedSq
 
 #┌───────────────────────────────────────────┐
 #│                    DEU                    │
