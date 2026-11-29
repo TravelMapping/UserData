@@ -599,6 +599,18 @@ POL 21Kra Str Ple
 POL 44Kra DwoTow Str
 POL 50Kra GorNarPR RonGrz
 
+# ────────
+# Warszawa
+# ────────
+
+POL M1 Mlo Kab
+POL M2 Bem Bro
+
+POL 4War ZerWsc DwoWil
+POL 10War PKPWola DwoCen #to Fort Wola
+POL 73War DwoWil KawBaz
+POL 76War MetMlo MetBem
+
 #┌───────────────────────────────────────────┐
 #│                    ROU                    │
 #└───────────────────────────────────────────┘
