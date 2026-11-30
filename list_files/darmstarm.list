@@ -277,6 +277,7 @@ MD US15 MD/PA 12 #hershey -> raleigh
 MD US15 VA/MD 17
 MD US29 25 I-495 #baltimore -> raleigh 9-25
 MD US29 DC/MD I-495 #11-26
+MD US29 MD99 25
 MD US40 MD/DE MD7/155
 MD US40 US15_N I-70(53) #hershey -> raleigh
 MD US40 MD43 MD152 #this is as far as i know. we apparently had a "really bad traffic day where we needed to take 40 home" but got on i-95 at an unknown point
@@ -300,18 +301,27 @@ MD MD8 MD18 End #stevensville 9-26
 MD MD18 End US301 #stevensville -> home 9-26
 MD MD22 US1Bus MD136 #guatemala trip 6-26 (baltimore -> home)
 MD MD22 MD136 I-95 #home -> harford 9-26
-MD MD23 US1 SchRd #en route to grandparents
+MD MD23 US1 MD138
 MD MD24 MD136 MD165 #lock 12 trip 7-26
+MD MD24 US1/924 MD23
 MD MD26 US15 MD194
+MD MD30 MD30BusHam_S MD91
+MD MD30BusHam MD833 MD30_S
+MD MD32 MD91 MD99
 MD MD41 I-695 JopRd #micro center
 MD MD43 I-695 US40
 MD MD45 MD145 TimRd #to christmas tree farm
+MD MD45 MD138 MD137
 MD MD51 I-68 WV/MD #charleston -> home 11-26
 #MD MD85 I-270 Spectrum Drive #hershey trip 2025
 MD MD90 MD528 MD589 #rehoboth -> home 10-26 
+MD MD91 MD30 MD32
+MD MD99 MD32 US29
 MD MD136 MD22 MD440 #guatemala trip 6-26 (baltimore -> home)
 MD MD136 MD624 MD24 #lock 12 trip 7-26
 MD MD136 MD165 MD440
+MD MD137 MD45 GunRd
+MD MD138 MD23 MD45
 MD MD140 I-795 US15 #cunningham falls trip
 MD MD145 MD45 MD165 #baltimore -> home 8-26
 MD MD146 MD45 SchRd #towson to grandparents
@@ -322,6 +332,7 @@ MD MD152 MD165 US1 #baltimore -> home 8-26
 #MD MD152 MD146 Charles St #en route to grandparents
 MD MD152 I-95 US40 #newark -> baltimore 8-26
 MD MD155 MD22 US40/7 #clinched 9-26
+MD MD156 MD22 MD155
 MD MD161 MD155 US1 #clinched 5-26
 #MD MD165 MD23_E Furnace Rd #en route to grandparents
 MD MD165 MD24 MD/PA #lock 12 trip 7-26
@@ -386,6 +397,7 @@ MD MD528 MD/DE MD90 #home -> rehoboth 10-26
 MD MD544 MD313 US301
 MD MD545 MD213 KirkRd #clinched 6-8-26
 MD MD552 US50/301 End #stevensville 9-26
+MD MD562 MarRd MD138
 MD MD589 MD90 US113 #home -> rehoboth 10-26 
 MD MD591 US1 End #raleigh -> home 5-26 (side quest)
 MD MD591WOc US1 End #raleigh -> home 5-26 (side quest)
@@ -397,8 +409,10 @@ MD MD725 OldCraHwy US301 #raleigh -> home thanksgiving 2025
 MD MD763 MD155 JunSt
 MD MD781 US40 MD281 #elkton -> home 6-29-26
 MD MD802 MD8_S MD8_N #stevensville 9-26
+MD MD833 MD88 MD30Bus
 MD MD835A MD8 US50/301 #stevensville 9-26
 MD MD896 MD/PA DE/MD
+MD MD924 US1Bus_S US1/24
 MD MD978 US301 MD214_E #raleigh -> home thanksgiving 2025
 #washington dc
 DC RockCrkPkwy FSt US29 #hershey trip 2025
