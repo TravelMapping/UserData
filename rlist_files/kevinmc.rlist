@@ -548,8 +548,12 @@ VA BluLn RRWasNatAir VA/DC
 VA YelLn RRWasNatAir VA/DC
 
 # 2026-12-03
+VA AerTrn ConB MainTer
 VA SilLn Ash EFalChu
 VA OraLn VieFaiGMU VA/DC
+
+# 2026-12-04
+VA AerTrn MainTer ConCD
 
 #################
 # WEST VIRGINIA #
