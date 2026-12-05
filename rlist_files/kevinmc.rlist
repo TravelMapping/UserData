@@ -260,6 +260,13 @@ DC RedLn GalPla MetCen
 # 2022-08-13
 DC RedLn WooPk DupCir
 
+# 2026-12-03
+DC OraLn VA/DC MetCen
+
+# 2026-12-04
+DC RedLn GalPla DC/MD
+DC GreLn MD/DC DC/MD
+
 ###########
 # FLORIDA #
 ###########
@@ -337,6 +344,11 @@ KS SW CO/KS KS/MO
 
 # 2012-05-16
 MD CamLn DC/MD Lau
+
+# 2026-12-04
+MD RedLnGle DC/MD Gle
+MD GreLn DC/MD Gre
+MD GreLnSui BraAve MD/DC
 
 ############
 # MISSOURI #
@@ -493,6 +505,9 @@ NC PI Cha Dur
 # 2024-09-02
 NC BluLn EastWestBlvd UNCChaMain
 
+# 2026-11-20
+NC BluLn Car I-485
+
 ########
 # OHIO #
 ########
@@ -531,6 +546,14 @@ UT CZ NV/UT UT/CO
 # 2022-08-14
 VA BluLn RRWasNatAir VA/DC
 VA YelLn RRWasNatAir VA/DC
+
+# 2026-12-03
+VA AerTrn ConB MainTer
+VA SilLn Ash EFalChu
+VA OraLn VieFaiGMU VA/DC
+
+# 2026-12-04
+VA AerTrn MainTer ConCD
 
 #################
 # WEST VIRGINIA #
