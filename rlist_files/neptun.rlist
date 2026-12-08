@@ -1,5 +1,5 @@
 # ──────────
-# 2026-11-29
+# 2026-12-07
 # ──────────
 
 # ─────────
@@ -236,13 +236,19 @@ CZE S22Mor MosJab MosJabZas
 # Wien
 # ────
 
-AUT U2 Schr Tab
-AUT U4 Scho WienHei
+AUT U1 Leo Sch
+AUT U1 Kar HauSudTirPla
+AUT U2 Pra Kar
+AUT U4 Schw WienHei
 
 AUT 1Wie PraHau Schw
 AUT 2Wie Schw Tabs
+AUT 25Wie Kra JosBauGas
+AUT 26Wie KagPla JosBauGas
+AUT DWie RingVol Scho
 
 AUT S1 +DIV_S2S7 +DIV_REX1
+AUT S2 WienLeo WienPra
 AUT S7 WienRen Flu
 AUT S40 TulDon WienFraJosBah
 AUT S60 WienMie BruLei
