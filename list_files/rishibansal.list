@@ -11,6 +11,7 @@
 #Update 11 New Mexico Colorado Kansas Missouri
 #Update 12 Tehachapi
 #Update 13 Bakersfield LA
+#Update 14 AnzaBorregoOffroading
 
 #Interstate
 CA I-5 5A 446 #HomeBayArea
@@ -119,7 +120,7 @@ CA CA73 I-5 18 #UCLA
 CA CA74 FaiAve PalmDesLim
 CA CA75 I-5(5A) I-5(14A) #Home
 CA CA76 OldGroRd CA79 #PLMR
-CA CA78 1A CA79_S #HomeJuln
+CA CA78 1A SplMtnRd #HomeJulnOcotillo
 CA CA79 I-8 I-15(61) #JlnEly
 CA CA79 ScoRd DomPkwy #Idyllwild
 CA CA90Yor KraBlvd CA91 #Violet1
@@ -340,6 +341,11 @@ CA US101HisSan I-5(11A) LeuBlvd
 CA US395HisPow I-15(14) I-15(26)
 CA US395HisVis US395His AutoParkWay
 CA US395HisTem I-15(28) I-15(58)
+
+#Historic Trails
+CA JBTrlCen SplMtnRd YaqPassRd_N
+CA JBTrlCen CA79_War CA371_E
+CA JBTrlCen 22(215) 29(215)
 
 #National Parks
 CA ParkBlvd CA62_W BasRd #JoshuaTree

@@ -2174,11 +2174,13 @@ AZ US64 AZ/NM US160 #11302024 Moab Trip
 AZ US89 AZ64 I-40BL/180 
 AZ US89AltFre AZ/UT AZ67
 AZ US89 US160 AZ64 #09122024 Grand Junction to Phoenix
+AZ US89 AZ64 LkPowBlvd #121426 Mohave Inv 
 AZ US93 US60 67 #091626 Mohave Annual Mtg 
 AZ US93 67 I-40(48) #07192024 Travel to Flagstaff to visit Parks  
 AZ US160 AZ/NM US191_S  #06292024
 AZ US160 US163 US89 #09122024 Grand Junction to Phoenix
-AZ US163 AZ/UT US160 #09122024 Grand Junction to Phoenix  
+AZ US163 AZ/UT US160 #09122024 Grand Junction to Phoenix
+AZ US180 GraCynNP I-40BL_W #121426 Mohave Inv  
 AZ US191 US160_W BIA7  #06292024
 AZ US191 AZ181 AZ80
 AZ US191 I-40(333) BIA7 #09092024 Navopache to Grand Junction
@@ -2192,7 +2194,8 @@ AZ LoopRd US89_N US89_S #07192024 Travel to Flagstaff to visit Parks
 AZ SkyHarBlvd I-10 AZ202
 AZ WalCanRd I-40 VisCen #07192024 Travel to Flagstaff to visit Parks
 AZ AZ24 AZ202 IroRd #09082024 Travel to Visit Navopache Electric
-AZ AZ51 I-10 15 #091926 Mohave Annual Mtg   
+AZ AZ51 I-10 15 #091926 Mohave Annual Mtg
+AZ AZ64 US180_E US89 #121426 Mohave Inv   
 AZ AZ64 I-40 US89
 AZ AZ67 US89Alt BriAngPt
 AZ AZ69 AZ169 AZ89 #091826 Mohave Annual Mtg
@@ -2204,7 +2207,8 @@ AZ AZ85 I-8 Mex/USA
 AZ AZ86 AZ85 16thAve
 AZ AZ87 MainSt AZ202(13) #091626 Mohave Annual Mtg 
 AZ AZ89 US93 I-40 #091826 Mohave Annual Mtg 
-AZ AZ89A 317 AZ179 #091826 Mohave Annual Mtg 
+AZ AZ89A 317 AZ179 #091826 Mohave Annual Mtg
+AZ AZ89A I-17(337) I-40BL #121426 Mohave Inv  
 AZ AZ90 AZ82 AZ92
 AZ AZ90 AZ80 AZ92 
 AZ AZ92 AZ90 MonCanRd
