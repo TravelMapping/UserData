@@ -7,6 +7,7 @@ DC NESpr WasUniSta NY NESpr PennSta
 LA NO NewOrl IL NO UniSta
 OR AC Eug BC AC VanPacCen
 VA NENew NewNews DC NENew WasUniSta
+VA NENor Nor VA NENor Ale
 
 #AZ Valley Metro Rail
 AZ A DowPhoHub GilRdMainSt
@@ -151,14 +152,13 @@ UT GreLn WestValCen Air
 UT SLn CenPoi Fai
 
 #Washington Metro
-VA BluLn KingStOldTown MD BluLn DowLar
-DC GreLn Wat MD GreLn Gre
+VA BluLn FraSpr MD BluLn DowLar
+MD GreLnSui BraAve MD GreLn Gre
 VA OraLn VieFaiGMU MD OraLn NewCar
 MD RedLn ShaGro MD RedLnGle Gle
 VA SilLn Ash MD SilLn DowLar
 VA SilLnNew Ash MD SilLnNew NewCar
-VA YelLn KingStOldTown DC YelLn MtVerSq
-
+VA YelLn Hun DC YelLn MtVerSq
 
 #US Airpoirts Airside
 CA AutPeoMov CenTerB ConB
