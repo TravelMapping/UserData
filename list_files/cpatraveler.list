@@ -2153,7 +2153,8 @@ AR AR949-3 US270 TomBend #082226 Pickup Beau
 AR AR949-4 US270 JopCamRd #082226 Pickup Beau 
 AR AR980Cor CorMunAir US62/67 #112825 CONM Inventory
 AR AR980Mor AR9 MorMunAir #062226 Jemez Bd Mtg
-AR AR980Rec RecAir US49/1 #112726 Initial SE CO 
+AR AR980Rec RecAir US49/1 #112726 Initial SE CO
+AZ I-8 CA/AZ 115A #121826 Mohave FW 
 AZ I-8 178 115A 
 AZ I-10 CA/AZ AZ/NM #29Palms Drive
 AZ I-15 NV/AZ AZ/UT
@@ -2161,7 +2162,10 @@ AZ I-17 341 200A #09122024 Grand Junction to Phoenix
 AZ I-19 I-19BL 101 
 AZ I-40 48 AZ/NM #Vegas Trip
 AZ I-40 48 CA/AZ #07192024 Travel to Flagstaff to visit Parks
+AZ I-8BLGil I-8_W I-8_E #121826 Mohave FW
+AZ I-8BLYum CA/AZ I-8_E #121826 Mohave FW
 AZ I-19BLNog Mex/USA AZ82
+AZ I-10BLQua I-10_W I-10_E #121826 Mohave FW
 AZ I-40BLAsh I-40_W I-40_E #07192024 Travel to Flagstaff to visit Parks
 AZ I-40BLFla I-40_E I-40_W #07192024 Travel to Flagstaff to visit Parks
 AZ I-40BLSel I-40_W I-40_E #07192024 Travel to Flagstaff to visit Parks
@@ -2177,7 +2181,8 @@ AZ US89 US160 AZ64 #09122024 Grand Junction to Phoenix
 AZ US89 AZ64 LkPowBlvd #121426 Mohave Inv 
 AZ US89 LkPowBlvd AZ/UT #121526 Mohave Inv
 AZ US93 US60 67 #091626 Mohave Annual Mtg 
-AZ US93 67 I-40(48) #07192024 Travel to Flagstaff to visit Parks  
+AZ US93 67 I-40(48) #07192024 Travel to Flagstaff to visit Parks
+AZ US95 MEX/USA I-10(17) #121826 Mohave FW  
 AZ US160 AZ/NM US191_S  #06292024
 AZ US160 US163 US89 #09122024 Grand Junction to Phoenix
 AZ US163 AZ/UT US160 #09122024 Grand Junction to Phoenix
@@ -2191,7 +2196,8 @@ AZ US66HisKin I-40(139) ToUS93 #07192024 Travel to Flagstaff to visit Parks
 AZ US66HisHol I-40(285) I-40(289) #09092024 Navopache to Grand Junction     
 AZ MonCanRd AZ92 CorMemOve
 AZ BonCanRd PinCanRd MasPt
-AZ LoopRd US89_N US89_S #07192024 Travel to Flagstaff to visit Parks    
+AZ LoopRd US89_N US89_S #07192024 Travel to Flagstaff to visit Parks
+AZ NorPkwy AZ303 NorAve #121926 Mohave FW    
 AZ SkyHarBlvd I-10 AZ202
 AZ WalCanRd I-40 VisCen #07192024 Travel to Flagstaff to visit Parks
 AZ AZ24 AZ202 IroRd #09082024 Travel to Visit Navopache Electric
@@ -2204,22 +2210,27 @@ AZ AZ74 US60 I-17 #091826 Mohave Annual Mtg
 AZ AZ77 US60_E I-40(286) #09092024 Navopache to Grand Junction 
 AZ AZ80 US191 AZ90
 AZ AZ82 I-19BL AZ90
-AZ AZ85 I-8 Mex/USA
+AZ AZ85 MEX/USA I-8 #Pipes Organ Visit
+AZ AZ85 I-8 I-10 #121826 Mohave FW
 AZ AZ86 AZ85 16thAve
-AZ AZ87 MainSt AZ202(13) #091626 Mohave Annual Mtg 
+AZ AZ87 MainSt AZ202(13) #091626 Mohave Annual Mtg
+AZ AZ587 AZ202(13)  #121926 Mohave FW
 AZ AZ89 US93 I-40 #091826 Mohave Annual Mtg 
 AZ AZ89A 317 AZ179 #091826 Mohave Annual Mtg
 AZ AZ89A I-17(337) I-40BL #121426 Mohave Inv  
 AZ AZ90 AZ82 AZ92
 AZ AZ90 AZ80 AZ92 
 AZ AZ92 AZ90 MonCanRd
+AZ AZ95 I-10BL/95 #121826 Mohave FW
 AZ AZ95 AZ95SPar I-40 #052026 Complete I 40
 AZ AZ95Bul CA/AZ BulPkwy #07192024 Travel to Flagstaff to visit Parks
 AZ AZ95SPaD AZ95 TakPoiRd #052026 Complete I 40
 AZ AZ95SPar CA/AZ AZ95 #052026 Complete I 40
 AZ AZ96 BruMineRd AZ97 #091626 Mohave Annual Mtg
 AZ AZ97 US93 AZ96 #091626 Mohave Annual Mtg
-AZ AZ101 23B 29 #091926 Mohave Annual Mtg 
+AZ AZ101 1 23B #121926 Mohave FW
+AZ AZ101 23B 29 #091926 Mohave Annual Mtg
+AZ AZ101 29 51 #121926 Mohave FW  
 AZ AZ101 51 55A #091626 Mohave Annual Mtg
 AZ AZ101 55A 61B #09082024 Travel to Visit Navopache Electric 
 AZ AZ143 McDRd 1 #09082024 Travel to Visit Navopache Electric
@@ -2228,14 +2239,19 @@ AZ AZ179 I-17 AZ89A #091826 Mohave Annual Mtg
 AZ AZ181 PinCanRd US191 
 AZ AZ186 I-10 AZ181  
 AZ AZ188 US60 GraAirRd
+AZ AZ195 End I-8 #121826 Mohave FW
 AZ AZ202 1A 78
 AZ AZ210 BroBlvd GolfLinRd
-AZ AZ260 US60_E WooLakeRd #09082024 Travel to Visit Navopache Electric     
+AZ AZ260 US60_E WooLakeRd #09082024 Travel to Visit Navopache Electric
+AZ AZ303 CanTraBlvd I-17 #121926 Mohave FW     
 AZ AZ389 UT/AZ US89Alt
+AZ AZ587 I-10 AZ87 #121926 Mohave FW
 AZ US66HisKin I-40(1) ToUS93 #052026 Complete I 40
 AZ US80HisMes May SosRd #091626 Mohave Annual Mtg
 AZ US89AHisCla AZ89A_S AZ89A_N #091826 Mohave Annual Mtg  
 CA I-5 MEX/USA 135C #MC Tijuana Trip
+CA I-8 170 CA/AZ #121826 Mohave FW
+CA I-8BLYum I-8(170) CA/AZ #121826 Mohave FW
 CA I-10 CA/AZ 1 #Trip to 29Palms
 CA I-15 109 CA/NV #Las Vegas Wedding Trip
 CA I-15BLBar I-15_S I-15_N #052026 Complete I 40 
@@ -6094,6 +6110,7 @@ UT UT275 UT95 NatBriNM #051625 Mohave to San Isabel
 UT UT279 US191 End #12012024 Moab Trip
 UT UT313 US191 End #12012024 Moab Trip
 UT UT318 UT9 QuaCreSP #03302025 Sidetrip Mohave FW
+UT WinRecRte UT148 UT143 #11172017 Pipe Spring
 VA I-64 WV/VA 250 #020421 Trip to Mom
 VA I-64 16 WV/VA #011818 Highland Inventory
 VA I-64 195 200 #081719 CFC Meeting  
