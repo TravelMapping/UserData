@@ -1,4 +1,4 @@
-#everywhere that darmstarm has been up to 12-10-26
+#everywhere that darmstarm has been up to 12-19-26
 #default: Region Route Waypoint1 Waypoint2
 #multi-region: Region1 Route1 Waypoint1 Region2 Route2 Waypoint2
 #USA
@@ -337,7 +337,7 @@ MD MD161 MD155 US1 #clinched 5-26
 #MD MD165 MD23_E Furnace Rd #en route to grandparents
 MD MD165 MD24 MD/PA #lock 12 trip 7-26
 MD MD165 MD145 MD152 #baltimore -> home 8-26
-MD MD175 I-95 US1 #11-26 (gas)
+MD MD175 US29 US1
 MD MD188 McABlvd MD190 #hershey trip 2025
 MD MD189 I-270 MD190 #guatemala trip 6-26 (baltimore -> dulles)
 MD MD190 MD188 I-495 #hershey trip 2025
