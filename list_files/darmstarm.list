@@ -1,4 +1,4 @@
-#everywhere that darmstarm has been up to 12-19-26
+#everywhere that darmstarm has been up to 12-20-26
 #default: Region Route Waypoint1 Waypoint2
 #multi-region: Region1 Route1 Waypoint1 Region2 Route2 Waypoint2
 #USA
@@ -148,6 +148,7 @@ PA PA14 US15 LibSt #canada trip 6-26 (br stop)
 PA PA23 PA100 PA345 #poughkeepsie -> home 7-19-26
 PA PA23 PA625 PA897_S #road trip 8-1-26
 PA PA24 PA216 PA851_E
+PA PA24 PA851_E MD/PA #christmas '26
 PA PA26 UniDr US322
 PA PA29Pho PhoPike BriSt_W #senior prom, 2022
 PA PA29Pho I-78 PA100_S #poughkeepsie -> home 7-19-26
@@ -233,6 +234,8 @@ PA PA841AltTrkWes PA841_N PA841_S
 PA PA842 US322Bus PA841 #common, extended to west chester 5/26, clinched 7-3-26
 PA PA851 PA425 ConRd #lock 12 trip 7-26
 PA PA851 PA24_N PA74
+PA PA851 PA851TrkShr_E PA24_S #christmas '26
+PA PA851TrkShr MainSt_S PA851_E #christmas '26
 PA PA895 PA183 HawkMouRd #hawk mountain trip
 PA PA896 MD/PA US30
 PA PA896 US30 PA340 #road trip 10-2-26
@@ -302,6 +305,7 @@ MD MD18 End US301 #stevensville -> home 9-26
 MD MD22 US1Bus MD136 #guatemala trip 6-26 (baltimore -> home)
 MD MD22 MD136 I-95 #home -> harford 9-26
 MD MD23 US1 MD138
+MD MD23 MD/PA MD136
 MD MD24 MD136 MD165 #lock 12 trip 7-26
 MD MD24 US1/924 MD23
 MD MD26 US15 MD194
@@ -312,6 +316,7 @@ MD MD41 I-695 JopRd #micro center
 MD MD43 I-695 US40
 MD MD45 MD145 TimRd #to christmas tree farm
 MD MD45 MD138 MD137
+MD MD45 MD145 MD/PA #christmas '26
 MD MD51 I-68 WV/MD #charleston -> home 11-26
 #MD MD85 I-270 Spectrum Drive #hershey trip 2025
 MD MD90 MD528 MD589 #rehoboth -> home 10-26 
@@ -320,6 +325,7 @@ MD MD99 MD32 US29
 MD MD136 MD22 MD440 #guatemala trip 6-26 (baltimore -> home)
 MD MD136 MD624 MD24 #lock 12 trip 7-26
 MD MD136 MD165 MD440
+MD MD136 MD23 MD440
 MD MD137 MD45 GunRd
 MD MD138 MD23 MD45
 MD MD140 I-795 US15 #cunningham falls trip
