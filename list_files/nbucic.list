@@ -476,3 +476,14 @@ HRV D550 D517 D7
 HRV Z4170 Vin/Rok Z4221
 HRV Z4218 Z4202 Z4221
 HRV Z4221 Z4218 Z4170
+
+##########################
+## Place: Various fixes ##
+## Date: 11.12.2026.    ##
+##########################
+AUT B96 A10 B99_N
+HRV D36 D1/D3 Z3152
+HRV D36 D30_N Z3124
+HRV D232 D36_Nov HRV/BIH
+HRV Z3256 L34111 D1
+

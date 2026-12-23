@@ -293,8 +293,10 @@ JPN KeihinTohokuLn JK12 JK09
 JPN SaikyoLn JA08 JA26
 JPN MusashinoLn JM28 JM13
 JPN MusashinoLn JM10 JE01
+JPN MusashinoLnMa JM10 JE14
 JPN YokosukaSobuLn JO07 JO28
-JPN ChuoRapidLn JC01 JC11
+JPN ChuoRapidLn JC01 JC24
+JPN ChuoLnE JC24 JC32
 JPN UtsunomiyaLn Koga JU01
 JPN TohokuLn Natori Sendai
 JPN KawagoeLn Omiya Kawagoe
@@ -323,6 +325,7 @@ JPN TsuyamaLn Okayama Tsuyama
 JPN SaninLn Tottori TottoriDai
 JPN InbiLn Tottori Tsuyama
 JPN KansaiLnW Q38 Q36
+JPN YamatojiLn Q19 Q17
 JPN JRNaraLn D01 D21
 JPN HanwaLn R20 R45
 JPN JRTozaiLn H41 H44
@@ -332,6 +335,11 @@ JPN KansaiAirportLn S45 S47
 JPN YosanLn Y36 Y55/U00
 
 ### HEAVY 
+## SEIBU
+JPN SeibuChichibuLn SI31 SI36
+JPN IkebukuroLn SI01 SI31
+JPN SeibuShinjukuLn SS01 SS29
+
 ## TOBU
 JPN TobuNikkoLn TS30 TN25
 JPN SkytreeLn TS01 TS30
@@ -407,7 +415,7 @@ JPN MarunouchiLn M08 M25
 JPN HibiyaLn H01 H22
 JPN TozaiLnTo T01 T23
 JPN ChiyodaLn C01 C19
-JPN YurakuchoLn Y09 Y22
+JPN YurakuchoLn Y01 Y22
 JPN HanzomonLn Z01 Z14
 JPN NambokuLnTo N01 N19
 JPN FukutoshinLn F01 F16
@@ -430,12 +438,12 @@ JPN SakuradoriLn S02 S05
 
 ## KYOTO SUBWAY
 JPN KarasumaLn K09 K11
-JPN TozaiLnKyo T12 T17
+JPN TozaiLnKyo T09 T17
 
 ## OSAKA SUBWAY
 JPN KitakyuNambokuLn M06 M11
 JPN MidosujiLn M11 M26
-JPN TanimachiLn T20 T27
+JPN TanimachiLn T11 T27
 JPN YotsubashiLn Y11 Y21
 JPN ChuoLnO C11 C19
 JPN SennichiLn S12 S18
@@ -465,11 +473,12 @@ JPN 5Mat 5 24
 JPN 3Mat 17 24
 
 ## OTHER JAPAN ONE-OFFS
+JPN FujikyukoLn FJ01 FJ18
 JPN InaLn NS01 NS02
 JPN TsukubaExpress TX01 TX10
 JPN AccExpHan KK17 KS42
 JPN TokMon MO01 MO11
-JPN RinkaiLn R03 R08
+JPN RinkaiLn R01 R08
 JPN YurikamomeLn U01 U16
 JPN MinatoMiraiLn MM01 MM06
 JPN ShoMon SMR1 SMR8
@@ -478,6 +487,7 @@ JPN NaganoLn N1 N24
 JPN AichiLoopLn 10 12
 JPN ArashiyamaTm A5 A13
 JPN OsaMon 11 19
+JPN OsaMon 23 24
 JPN UemachiLn HN01 HN10
 JPN ChizuLn Kamigori Chizu
 JPN OkiMon 1 7
@@ -550,7 +560,7 @@ THA ARL A1 A8
 THA DarkRedLn RN01 RN08
 THA BlueLn BL31 BL11
 THA PinkLn PK14 PK16
-THA SilLn CEN S7
+THA SilLn CEN S12
 THA SukLn N17 E5
 THA GoldLn G1 G2
 
