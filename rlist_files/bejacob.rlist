@@ -6,6 +6,8 @@ DC FL WasUniSta FL FL Mia
 DC NESpr WasUniSta NY NESpr PennSta
 LA NO NewOrl IL NO UniSta
 OR AC Eug BC AC VanPacCen
+VA NENew NewNews DC NENew WasUniSta
+VA NENor Nor VA NENor Ale
 
 #AZ Valley Metro Rail
 AZ A DowPhoHub GilRdMainSt
@@ -150,14 +152,13 @@ UT GreLn WestValCen Air
 UT SLn CenPoi Fai
 
 #Washington Metro
-DC GreLn Wat DC GreLn GalPla
-MD RedLn Roc DC RedLn UniSta
-VA BluLn KingStOldTown DC BluLn FedCenSW
-VA OraLn EFallsChu VA OraLn Cla
-VA OraLn Ros DC OraLn FedCenSW
-VA SilLn DulIntAir VA SilLn Cla
-VA SilLn Ros DC SilLn FedCenSW
-VA YelLn KingStOldTown DC YelLn GalPla
+VA BluLn FraSpr MD BluLn DowLar
+MD GreLnSui BraAve MD GreLn Gre
+VA OraLn VieFaiGMU MD OraLn NewCar
+MD RedLn ShaGro MD RedLnGle Gle
+VA SilLn Ash MD SilLn DowLar
+VA SilLnNew Ash MD SilLnNew NewCar
+VA YelLn Hun DC YelLn MtVerSq
 
 #US Airpoirts Airside
 CA AutPeoMov CenTerB ConB
@@ -337,7 +338,15 @@ ESP-AN L1Mal AndTech Per
 ESP-AN L2Mal Per PalDep
 ESP-AN L1 CiuExpo OliQui
 ESP-AN T1 PlaNue LuisMor
+ESP-CT R2N PasGra Aer
 ESP-MC C4f Car Nie
+
+#Barcelona Metro/Trams
+ESP-CT L2 SagFam PasGra
+ESP-CT L3 Dia PasGra
+ESP-CT L4 Bog Gir
+ESP-CT L5 SagFam Dia
+ESP-CT T4 Glo Ver
 
 #Europe Misc.
 SCT HMLEdi EdiWav Sti

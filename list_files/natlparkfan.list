@@ -496,6 +496,7 @@ IL	IL26	IL17	IL18_E	#2017-07 Double the Fun
 IL	IL29	IL6	IL17_E	#2017-07 Double the Fun
 IL	IL29	IL9_W	DetDr	
 IL	IL29	SanAve_E	I-55BL_S	#2021-06 After the Blip
+IL	IL29	CR7	IL9_E	#2026-12 Illinois
 IL	IL3	CedSt_S	NewPoagRd	#2015-06 Land of Lincoln
 IL	IL33	MainSt_Die	IL130_S	#2015-06 Land of Lincoln
 IL	IL33	OldUS50_E	US50	#2015-06 Land of Lincoln
@@ -529,7 +530,7 @@ IL	IL83	LakeCookRd	IL53	#2025-04 AACR Chicago
 IL	IL83	US14	IL68	#2026-06 Illinois
 IL	IL83	US45_S	IL56	
 IL	IL89	IL116	CR11	#2021-06 After the Blip
-IL	IL9	CouSt	US51Bus	
+IL	IL9	IL29_S	US51Bus	#2026-12 Illinois
 IL	IL91	US150	AltaLn	#2026-06 Illinois
 IL	IL97	I-55BL	WalSt_Spr	#2010-07 Illinois Missouri_2016-07 Help Me I'm Melting_2024-05 Wagons Ho
 IL	IL98	IL29	I-155	

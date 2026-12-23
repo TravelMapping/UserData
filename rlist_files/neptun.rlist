@@ -1,5 +1,5 @@
 # ──────────
-# 2026-11-18
+# 2026-12-07
 # ──────────
 
 # ─────────
@@ -236,13 +236,19 @@ CZE S22Mor MosJab MosJabZas
 # Wien
 # ────
 
-AUT U2 Schr Tab
-AUT U4 Scho WienHei
+AUT U1 Leo Sch
+AUT U1 Kar HauSudTirPla
+AUT U2 Pra Kar
+AUT U4 Schw WienHei
 
 AUT 1Wie PraHau Schw
 AUT 2Wie Schw Tabs
+AUT 25Wie Kra JosBauGas
+AUT 26Wie KagPla JosBauGas
+AUT DWie RingVol Scho
 
 AUT S1 +DIV_S2S7 +DIV_REX1
+AUT S2 WienLeo WienPra
 AUT S7 WienRen Flu
 AUT S40 TulDon WienFraJosBah
 AUT S60 WienMie BruLei
@@ -278,6 +284,24 @@ AUT 50Lin Pos Hau
 AUT S1Obe LinzHau +DIV_R53
 AUT S2Obe Wels LinzHau
 AUT S3Obe LinzHau Pre
+
+#┌───────────────────────────────────────────┐
+#│                    BGR                    │
+#└───────────────────────────────────────────┘
+
+# ─────
+# Sofia
+# ─────
+
+BGR M1 KonVel BusPark
+BGR M2 KnuMarLui Vit
+BGR M3 HadDim GorBan
+BGR M4 KonVel SofAirPort
+
+BGR 10Sof VitBul MetVit
+BGR 11Sof MetKonVel NadNad
+BGR 20Sof TeaSof IskSho
+BGR 27Sof KnuMarLui SveNedSq
 
 #┌───────────────────────────────────────────┐
 #│                    DEU                    │
@@ -580,6 +604,18 @@ POL 20Kra RonGrz MalyPlaPR
 POL 21Kra Str Ple
 POL 44Kra DwoTow Str
 POL 50Kra GorNarPR RonGrz
+
+# ────────
+# Warszawa
+# ────────
+
+POL M1 Mlo Kab
+POL M2 Bem Bro
+
+POL 4War ZerWsc DwoWil
+POL 10War PKPWola DwoCen #to Fort Wola
+POL 73War DwoWil KawBaz
+POL 76War MetMlo MetBem
 
 #┌───────────────────────────────────────────┐
 #│                    ROU                    │
