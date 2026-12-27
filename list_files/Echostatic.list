@@ -464,6 +464,9 @@ MN GRR I-94(171) MN23
 MN GRR CR3_Sau CR1_S
 MN LSCT CAN/USA MN/WI
 
+#United States Select Interstate Bridges
+OR LewClaBri US30 OR/WA
+
 #United States Historic Highways
 MN US61OldMoo 307thSt MN95
 MN US61OldMoo FireMonRd_N MN123_W
