@@ -1,4 +1,4 @@
-#everywhere that darmstarm has been up to 12-20-26
+#everywhere that darmstarm has been up to 12-31-26
 #default: Region Route Waypoint1 Waypoint2
 #multi-region: Region1 Route1 Waypoint1 Region2 Route2 Waypoint2
 #USA
@@ -786,7 +786,7 @@ VA US15BusFar US15_S US460Bus_E #panorama farms
 VA US15BusKey VA40_W US15_N #raleigh -> home 11-26
 VA US29 VA86 VA6_W #raleigh -> hershey
 VA US29 US33 I-64 #shanendoah trip 10-25
-VA US29 GalRd VA338
+VA US29 VA243 VA338
 VA US29BusChr US250Bus US29_N #uva track meet 4-26
 VA US33 VA280 US29 #shanendoah trip 10-25
 VA US48 I-81 WV/VA #dc -> charleston 11-26
@@ -846,13 +846,14 @@ VA VA92 US58 VA47/49 #raleigh -> home 11-26
 VA VA100 I-81(98) VA61 #raleigh -> blacksburg, shawnee -> blacksburg
 VA VA111 US11/460Bus US460Bus #spring break road trip 2026 (shawnee -> blacksburg)
 VA VA123 US1 I-95 #baltimore -> raleigh 9-25
-VA VA123 VA7 VA267
+VA VA123 VA243 VA267
 VA VA127 WV/VA US522 #charleston -> dc 11-26
 VA VA144 I-95 US1/301_S #hershey trip 2025
 VA VA151 VA6_E US250 #raleigh -> hershey 2024
 VA VA156BusHop VA36_W VA10_W #raleigh -> home easter 2026
 VA VA207 US301 I-95
 VA VA236 VA401 I-495
+VA VA243 VA123 US29/237
 #VA VA253 I-81 university blvd #shanendoah trip 10-25
 VA VA267 18 9B #guatemala trip 6-26 (baltimore -> dulles)
 VA VA267 19 I-66
