@@ -154,7 +154,7 @@ DEU-NI S7 HanHbf Cel                                            #2024
 DEU-BW IC55 StuHbf +DIV_Ubs                                     #2024, actually traveled as IC2162 but rerouted via Bruchsal
 DEU-BW ICE26 +DIV_Ubs KarRuheHbf                                #2024, actually traveled as IC2162 but rerouted via Bruchsal
 DEU-BW RE45 KarRuheHbf Epp                                      #2024
-DEU-BW S5Hei SinsHeimHbf Epp                                    #2024
+DEU-BW S7Hei SinsHeimHbf Epp                                    #2024, actually traveled as S5
 DEU-BW S1Man NecGem DEU-BW S1Mos MosBachNecElz                  #2024
 DEU-BW S41Hei MosBachNecElz Har                                 #2024
 DEU-BW RS71Ulm UlmHbf DEU-BY RS71Ulm WeiHorn                    #2024
